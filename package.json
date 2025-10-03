@@ -1,0 +1,19 @@
+{
+  "name": "proyecto1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "exercise-01": "node exercises/01excercise.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsjaramillo19-lang/20251002-introduction-javascript.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jsjaramillo19-lang/20251002-introduction-javascript/issues"
+  },
+  "homepage": "https://github.com/jsjaramillo19-lang/20251002-introduction-javascript#readme"
+}
