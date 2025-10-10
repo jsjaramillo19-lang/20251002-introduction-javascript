@@ -8,3 +8,5 @@ let coche = {
 };
 
 console.log(coche.info());
+
+//Enseña creación de objetos y métodos que acceden a propiedades con this.

@@ -7,3 +7,4 @@ while (counter >= 0) {
   counter--;
 }
  
+//Muestra uso de ciclo while, decremento y condición para filtrar números según regla específica.

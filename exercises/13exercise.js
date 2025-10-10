@@ -7,3 +7,4 @@ const resultado = numeros.map(num =>
 console.log(resultado);
 
 
+//Uso de programación funcional con map para crear un nuevo array basado en reglas sobre elementos.

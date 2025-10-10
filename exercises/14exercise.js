@@ -5,3 +5,6 @@ const filtrados = nombres.filter(nombre =>
 );
 
 console.log(filtrados);
+
+
+//Filtrado avanzado de arrays con múltiples condiciones para extraer subconjuntos de datos.

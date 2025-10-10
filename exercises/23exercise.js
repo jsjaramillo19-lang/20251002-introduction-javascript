@@ -7,3 +7,6 @@ if (encontrado) {
 } else {
   console.log("No encontrado");
 }
+
+
+//Uso de find para obtener el primer elemento que cumpla una condición y control de flujo.

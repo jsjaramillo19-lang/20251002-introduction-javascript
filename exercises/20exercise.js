@@ -9,3 +9,6 @@ console.log(bool1);
 
 let bool2 = Boolean("");
 console.log(bool2); 
+
+
+//Enseña correción de tipos explícita para transformar datos entre tipos básicos.

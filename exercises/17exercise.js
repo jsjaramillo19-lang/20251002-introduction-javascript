@@ -14,3 +14,5 @@ for (let i = 0; i < personas.length; i++) {
   }
 }
 
+
+//Combina arrays, objetos, bucles y condiciones para encontrar y detener búsqueda (break).

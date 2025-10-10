@@ -10,3 +10,6 @@ let promedio = suma / notas.length;
 
 console.log("Las notas son:", notas);
 console.log("El promedio es:", promedio);
+
+
+//Uso de arrays, bucle y cálculo de promedio, concepto clave en manejo de colecciones de datos.

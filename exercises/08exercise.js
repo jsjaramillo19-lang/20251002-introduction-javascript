@@ -5,3 +5,6 @@ for (let i = 0; i < lenguajes.length; i++) {
     console.log("¡Encontrado!");
   }
 }
+
+
+//Ejemplo básico de búsqueda en arrays con comparación simple dentro de un bucle.

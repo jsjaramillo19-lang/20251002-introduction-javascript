@@ -9,3 +9,5 @@ if (rol === "admin") {
 } else {
   console.log("Rol no válido");
 }
+
+//Ejemplifica control de flujo con if-else if-else para ejecutar código distinto según condiciones específicas.

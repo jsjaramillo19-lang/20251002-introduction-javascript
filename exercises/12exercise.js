@@ -9,3 +9,5 @@ const contarVocales = texto => {
 
 console.log(contarVocales("Hola")); 
 console.log(contarVocales("Mundo")); 
+
+//Combina iteración con strings y condicional para procesar texto y contar caracteres específicos.
